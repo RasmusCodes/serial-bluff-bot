@@ -1,0 +1,159 @@
+{
+ "seeds": [
+  600000,
+  600399
+ ],
+ "matches_per_condition": 2000,
+ "by_learning": {
+  "True": {
+   "per_match": {
+    "bid called, true": 0.867,
+    "bid called, false": 0.181,
+    "called, bid false": 4.9775,
+    "called, bid true": 0.777,
+    "not involved": 3.1975
+   },
+   "chips_per_match": 4.8865,
+   "chips_per_match_rounds_1_3": 1.5395,
+   "chips_per_match_rounds_4_10": 3.347,
+   "mean_jump": 1.5936826992103375,
+   "by_round": {
+    "bid called, true": [
+     123,
+     135,
+     160,
+     173,
+     170,
+     194,
+     183,
+     188,
+     197,
+     211
+    ],
+    "bid called, false": [
+     48,
+     45,
+     48,
+     32,
+     30,
+     30,
+     41,
+     30,
+     31,
+     27
+    ],
+    "called, bid false": [
+     1055,
+     1088,
+     1067,
+     1036,
+     1002,
+     960,
+     934,
+     958,
+     922,
+     933
+    ],
+    "called, bid true": [
+     111,
+     145,
+     152,
+     140,
+     151,
+     172,
+     157,
+     169,
+     171,
+     186
+    ],
+    "not involved": [
+     663,
+     587,
+     573,
+     619,
+     647,
+     644,
+     685,
+     655,
+     679,
+     643
+    ]
+   }
+  },
+  "False": {
+   "per_match": {
+    "bid called, true": 0.708,
+    "bid called, false": 0.2455,
+    "called, bid false": 5.4215,
+    "called, bid true": 0.663,
+    "not involved": 2.962
+   },
+   "chips_per_match": 5.221,
+   "chips_per_match_rounds_1_3": 1.5395,
+   "chips_per_match_rounds_4_10": 3.6815,
+   "mean_jump": 2.35407024894042,
+   "by_round": {
+    "bid called, true": [
+     123,
+     129,
+     140,
+     146,
+     129,
+     144,
+     149,
+     146,
+     147,
+     163
+    ],
+    "bid called, false": [
+     48,
+     49,
+     58,
+     50,
+     39,
+     51,
+     52,
+     48,
+     51,
+     45
+    ],
+    "called, bid false": [
+     1055,
+     1091,
+     1097,
+     1079,
+     1117,
+     1072,
+     1106,
+     1083,
+     1073,
+     1070
+    ],
+    "called, bid true": [
+     111,
+     144,
+     146,
+     151,
+     130,
+     137,
+     137,
+     125,
+     113,
+     132
+    ],
+    "not involved": [
+     663,
+     587,
+     559,
+     574,
+     585,
+     596,
+     556,
+     598,
+     616,
+     590
+    ]
+   }
+  }
+ }
+}
