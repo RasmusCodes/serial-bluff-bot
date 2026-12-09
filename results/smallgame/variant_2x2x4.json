@@ -1,0 +1,99 @@
+{
+  "players": 2,
+  "digits": 2,
+  "values": 4,
+  "hands_per_player": 10,
+  "bids": 16,
+  "cfr_iterations": 150,
+  "seconds_policies": 1140.6,
+  "seconds_cfr": 2416.1,
+  "policies": {
+    "bayes": {
+      "exploitability_per_seat": 0.8125,
+      "gains": [
+        1.0234375,
+        0.6015625
+      ],
+      "self_play_values": [
+        -0.1484375,
+        0.1484375
+      ]
+    },
+    "probability": {
+      "exploitability_per_seat": 0.96875,
+      "gains": [
+        0.5625,
+        1.375
+      ],
+      "self_play_values": [
+        0.4375,
+        -0.4375
+      ]
+    },
+    "bluffer": {
+      "exploitability_per_seat": 0.5296566486358643,
+      "gains": [
+        0.5670461947384666,
+        0.4922671025332619
+      ],
+      "self_play_values": [
+        5.194597808610979e-05,
+        -5.194597808610979e-05
+      ]
+    },
+    "random": {
+      "exploitability_per_seat": 0.8048125,
+      "gains": [
+        0.7522164884160001,
+        0.857408511584
+      ],
+      "self_play_values": [
+        0.067580386584,
+        -0.06758038658400001
+      ]
+    },
+    "equilibrium (CFR+)": {
+      "exploitability_per_seat": 0.001925242657313725,
+      "gains": [
+        0.0022380088030533422,
+        0.0016124765115741076
+      ],
+      "self_play_values": [
+        0.017285464465895076,
+        -0.017285464465895104
+      ]
+    }
+  },
+  "head_to_head": {
+    "bayes": {
+      "probability": 0.8203125,
+      "bluffer": 0.4359405040740967,
+      "random": 0.667919921875,
+      "equilibrium (CFR+)": -0.022674637596540526
+    },
+    "probability": {
+      "bayes": -0.8203125,
+      "bluffer": -0.028289794921875,
+      "random": 0.40234375,
+      "equilibrium (CFR+)": -0.09989960709603023
+    },
+    "bluffer": {
+      "bayes": -0.4359405040740967,
+      "probability": 0.028289794921875,
+      "random": 0.6604093938923379,
+      "equilibrium (CFR+)": -0.22771281697978246
+    },
+    "random": {
+      "bayes": -0.667919921875,
+      "probability": -0.40234375,
+      "bluffer": -0.6604093938923379,
+      "equilibrium (CFR+)": -0.6371030803951667
+    },
+    "equilibrium (CFR+)": {
+      "bayes": 0.02267463759654051,
+      "probability": 0.09989960709603021,
+      "bluffer": 0.22771281697978246,
+      "random": 0.6371030803951667
+    }
+  }
+}

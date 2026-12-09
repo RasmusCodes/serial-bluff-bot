@@ -1,0 +1,147 @@
+{
+  "players": 2,
+  "digits": 1,
+  "values": 6,
+  "hands_per_player": 6,
+  "bids": 12,
+  "cfr_iterations": 500,
+  "seconds_policies": 113.3,
+  "seconds_cfr": 390.1,
+  "policies": {
+    "bayes": {
+      "exploitability_per_seat": 0.19444444444444442,
+      "gains": [
+        0.3333333333333333,
+        0.05555555555555555
+      ],
+      "self_play_values": [
+        -0.16666666666666666,
+        0.16666666666666666
+      ]
+    },
+    "bayes (naive callers only)": {
+      "exploitability_per_seat": 0.16666666666666666,
+      "gains": [
+        0.3333333333333333,
+        0.0
+      ],
+      "self_play_values": [
+        -0.16666666666666666,
+        0.16666666666666666
+      ]
+    },
+    "bayes (mix 0.1)": {
+      "exploitability_per_seat": 0.26415177856056826,
+      "gains": [
+        0.4263612524869274,
+        0.10194230463420911
+      ],
+      "self_play_values": [
+        -0.20731907883100165,
+        0.20731907883100165
+      ]
+    },
+    "probability": {
+      "exploitability_per_seat": 0.5555555555555556,
+      "gains": [
+        0.0,
+        1.1111111111111112
+      ],
+      "self_play_values": [
+        0.9444444444444442,
+        -0.9444444444444444
+      ]
+    },
+    "bluffer": {
+      "exploitability_per_seat": 0.7070312499999999,
+      "gains": [
+        0.9507378472222221,
+        0.46332465277777773
+      ],
+      "self_play_values": [
+        -0.006293402777777795,
+        0.006293402777777828
+      ]
+    },
+    "random": {
+      "exploitability_per_seat": 0.8144211388259006,
+      "gains": [
+        0.8754572216225097,
+        0.7533850560292915
+      ],
+      "self_play_values": [
+        -0.02870741058698457,
+        0.028707410586984564
+      ]
+    },
+    "equilibrium (CFR+)": {
+      "exploitability_per_seat": 3.1514338708890643e-05,
+      "gains": [
+        2.999289553883011e-05,
+        3.3035781878951176e-05
+      ],
+      "self_play_values": [
+        -0.11109374236067691,
+        0.11109374236067693
+      ]
+    }
+  },
+  "head_to_head": {
+    "bayes": {
+      "bayes (naive callers only)": 0.0,
+      "bayes (mix 0.1)": -0.005298205481610585,
+      "probability": 0.5555555555555555,
+      "bluffer": 0.7018229166666666,
+      "random": 0.7684948979591836,
+      "equilibrium (CFR+)": -0.009425279220675119
+    },
+    "bayes (naive callers only)": {
+      "bayes": 0.0,
+      "bayes (mix 0.1)": 0.0,
+      "probability": 0.5555555555555555,
+      "bluffer": 0.70703125,
+      "random": 0.767361111111111,
+      "equilibrium (CFR+)": -0.009422383478904568
+    },
+    "bayes (mix 0.1)": {
+      "bayes": 0.005298205481610585,
+      "bayes (naive callers only)": 1.3877787807814457e-17,
+      "probability": 0.5555555555555555,
+      "bluffer": 0.6837813593300681,
+      "random": 0.7389137803004993,
+      "equilibrium (CFR+)": -0.021713588198849915
+    },
+    "probability": {
+      "bayes": -0.5555555555555556,
+      "bayes (naive callers only)": -0.5555555555555556,
+      "bayes (mix 0.1)": -0.5555555555555556,
+      "bluffer": 0.47916666666666663,
+      "random": 0.7281746031746031,
+      "equilibrium (CFR+)": -0.2677929674144161
+    },
+    "bluffer": {
+      "bayes": -0.7018229166666665,
+      "bayes (naive callers only)": -0.7070312499999999,
+      "bayes (mix 0.1)": -0.6837813593300681,
+      "probability": -0.47916666666666663,
+      "random": 0.6124581965309273,
+      "equilibrium (CFR+)": -0.4433131353325155
+    },
+    "random": {
+      "bayes": -0.7684948979591836,
+      "bayes (naive callers only)": -0.7673611111111109,
+      "bayes (mix 0.1)": -0.7389137803004991,
+      "probability": -0.728174603174603,
+      "bluffer": -0.612458196530927,
+      "equilibrium (CFR+)": -0.7266622098852256
+    },
+    "equilibrium (CFR+)": {
+      "bayes": 0.009425279220675126,
+      "bayes (naive callers only)": 0.009422383478904589,
+      "bayes (mix 0.1)": 0.02171358819884993,
+      "probability": 0.2677929674144161,
+      "bluffer": 0.44331313533251554,
+      "random": 0.7266622098852256
+    }
+  }
+}
